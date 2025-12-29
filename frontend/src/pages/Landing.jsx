@@ -177,7 +177,7 @@ const Landing = () => {
               Why Trade-A-Skill?
             </h2>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              Built on trust, powered by community. Here's what makes us different.
+              Built on trust, powered by community. Here is what makes us different.
             </p>
           </div>
           
