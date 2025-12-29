@@ -38,9 +38,6 @@
     * {
         @apply border-border;
     }
-    html {
-        @apply dark;
-    }
     body {
         @apply bg-background text-foreground;
         font-family: 'DM Sans', sans-serif;
@@ -55,7 +52,10 @@
 
 @layer utilities {
     .glass {
-        @apply bg-black/40 backdrop-blur-xl border border-white/10;
+        background: rgba(0, 0, 0, 0.4);
+        backdrop-filter: blur(24px);
+        -webkit-backdrop-filter: blur(24px);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
     }
     .glow-primary {
         box-shadow: 0 0 30px -5px rgba(124, 58, 237, 0.3);
@@ -64,7 +64,10 @@
         box-shadow: 0 0 30px -5px rgba(16, 185, 129, 0.3);
     }
     .gradient-text {
-        @apply bg-clip-text text-transparent bg-gradient-to-r from-white via-white to-white/50;
+        background: linear-gradient(to right, white, white, rgba(255, 255, 255, 0.5));
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
     }
     .grid-bg {
         background-image: linear-gradient(to right, rgba(128, 128, 128, 0.07) 1px, transparent 1px),
