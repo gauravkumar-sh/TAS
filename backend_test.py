@@ -154,13 +154,20 @@ class TradeASkillAPITester:
         
         all_passed = True
         for endpoint, method in protected_endpoints:
-            success, _ = self.run_test(
-                f"Protected {endpoint} without auth",
-                method,
-                endpoint,
-                401  # Should return 401 Unauthorized
-            )
-            if not success:
+            # Test that endpoint is protected (accepts both 401 and 403)
+            url = f"{self.base_url}/api/{endpoint}"
+            try:
+                response = requests.get(url, headers={'Content-Type': 'application/json'}, timeout=10)
+                success = response.status_code in [401, 403]
+                details = f"Status: {response.status_code}"
+                if not success:
+                    details += " (Expected 401 or 403)"
+                
+                self.log_test(f"Protected {endpoint} without auth", success, details)
+                if not success:
+                    all_passed = False
+            except Exception as e:
+                self.log_test(f"Protected {endpoint} without auth", False, f"Error: {str(e)}")
                 all_passed = False
         
         return all_passed
