@@ -99,7 +99,7 @@ const EditProfile = () => {
                   className="h-12 bg-secondary"
                   data-testid="edit-availability-input"
                 />
-                <p className="text-xs text-muted-foreground">Let others know when you're available for exchanges</p>
+                <p className="text-xs text-muted-foreground">Let others know when you are available for exchanges</p>
               </div>
 
               <div className="flex gap-4">

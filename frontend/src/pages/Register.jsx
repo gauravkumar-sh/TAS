@@ -46,7 +46,7 @@ const Register = () => {
           </div>
           <h1 className="text-3xl font-bold font-['Outfit'] mb-4">Check your email</h1>
           <p className="text-muted-foreground mb-8">
-            We've sent a verification link to <strong className="text-foreground">{email}</strong>. 
+            We have sent a verification link to <strong className="text-foreground">{email}</strong>. 
             Click the link to verify your account and start trading skills.
           </p>
           <div className="space-y-4">
@@ -58,7 +58,7 @@ const Register = () => {
               Go to Login
             </Button>
             <p className="text-sm text-muted-foreground">
-              Didn't receive the email?{' '}
+              Did not receive the email?{' '}
               <button 
                 onClick={() => setSuccess(false)} 
                 className="text-primary hover:underline"

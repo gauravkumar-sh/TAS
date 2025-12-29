@@ -213,7 +213,7 @@ const Exchanges = () => {
                                 {isTeacher ? 'Wants to learn' : 'Teaching'}: <span className="text-foreground">{exchange.skill_name}</span>
                               </p>
                               {exchange.message && (
-                                <p className="text-sm text-muted-foreground italic">"{exchange.message}"</p>
+                                <p className="text-sm text-muted-foreground italic">&ldquo;{exchange.message}&rdquo;</p>
                               )}
                             </div>
                           </div>

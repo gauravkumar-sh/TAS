@@ -52,7 +52,7 @@ const Login = () => {
         <div className="mx-auto w-full max-w-sm">
           <Link to="/" className="inline-flex items-center gap-2 text-muted-foreground hover:text-foreground mb-8 transition-colors">
             <ArrowLeft className="w-4 h-4" />
-            Back to home
+            Back to Home
           </Link>
           
           <div className="flex items-center gap-2 mb-8">
@@ -121,7 +121,7 @@ const Login = () => {
           )}
           
           <p className="mt-6 text-center text-sm text-muted-foreground">
-            Don't have an account?{' '}
+            Do not have an account?{' '}
             <Link to="/register" className="text-primary hover:underline font-medium" data-testid="goto-register">
               Sign up
             </Link>
@@ -139,7 +139,7 @@ const Login = () => {
         />
         <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
         <div className="absolute bottom-12 left-12 right-12 glass rounded-xl p-6">
-          <p className="text-lg font-medium mb-2">"Trade-A-Skill helped me learn guitar in exchange for teaching web development."</p>
+          <p className="text-lg font-medium mb-2">&ldquo;Trade-A-Skill helped me learn guitar in exchange for teaching web development.&rdquo;</p>
           <p className="text-sm text-muted-foreground">— Alex, Software Developer</p>
         </div>
       </div>
